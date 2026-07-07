@@ -1,0 +1,19 @@
+import type { ReactNode } from "react";
+
+interface CardProps {
+  children: ReactNode;
+  className?: string;
+}
+
+export function Card({ children, className = "" }: CardProps) {
+  return (
+    <div
+      className={[
+        "bg-surface border border-border rounded-lg overflow-hidden",
+        className,
+      ].join(" ")}
+    >
+      {children}
+    </div>
+  );
+}
