@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Net Worth Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app">
+
+    <header class="header">
+      <div class="header-inner">
+        <div class="header-brand">
+          <h1 class="header-title">Net Worth</h1>
+          <p class="header-subtitle">Personal Finance Dashboard</p>
+        </div>
+        <div class="header-right">
+          <div class="date-field">
+            <label for="asOfDate" class="date-label">As of</label>
+            <input type="month" id="asOfDate" class="date-input" />
+          </div>
+          <div id="nwBanner" class="nw-banner" aria-live="polite"></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="layout">
+
+      <aside class="sidebar">
+        <section class="input-section">
+          <h2 class="section-label">Net Worth</h2>
+          <div id="sidebarNW" class="sidebar-nw"></div>
+        </section>
+        <section class="input-section last">
+          <h2 class="section-label">Breakdown</h2>
+          <div id="sidebarBreakdown"></div>
+        </section>
+      </aside>
+
+      <main class="content">
+
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div>
+              <h2 class="chart-title">Asset Composition</h2>
+              <p class="chart-meta">Distribution of net worth by category &middot; add line items below to populate</p>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="nwChart" role="img" aria-label="Net worth composition donut chart"></canvas>
+          </div>
+        </div>
+
+        <div id="categoryCards" class="category-cards-grid" aria-label="Net worth categories"></div>
+
+      </main>
+
+    </div>
+
+    <footer class="footer">
+      <p>Data is saved locally in your browser. For educational purposes only &mdash; not financial advice.</p>
+    </footer>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

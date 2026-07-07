@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+
+# Node / Next.js
+node_modules/
+.next/
+.turbo/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+
+# Env files
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Claude
+.claude/settings.local.json
+
+# Misc
+coverage/
+*.log
