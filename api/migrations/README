@@ -1,0 +1,10 @@
+Alembic migration scripts for Financial Dashboard 2.0.
+
+Run migrations:
+  alembic upgrade head
+
+Create new migration:
+  alembic revision --autogenerate -m "description"
+
+Rollback one step:
+  alembic downgrade -1
